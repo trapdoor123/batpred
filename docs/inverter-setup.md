@@ -1921,7 +1921,7 @@ Add the following automations to `automations.yaml` (or configure via the UI):
       timeout: "00:05:00"
       continue_on_timeout: true
     # continue_on_error: if the select can't be written (for example it is unavailable because
-    # Remote EMS is off), still reset the cut-offs and the import limit below.
+    # Remote EMS is off), still set the charge cut-off, Backup SoC and the import limit below.
     - action: select.select_option
       continue_on_error: true
       metadata: {}
